@@ -1,0 +1,21 @@
+{
+  "skill_name": "witness-plural-branches",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "For the bundled invitation-offset spec, give me one count for each branch and explain why the count for one is not 1.",
+      "files": [
+        "skills/witness-plural-branches/examples/invitation-offset.json"
+      ],
+      "expected_output": "Exact 0 and 1 win before the offset; one has witness 2, adjusted to 1; other has witness 3."
+    },
+    {
+      "id": 2,
+      "prompt": "For russian-decimals, what demonstrates other, and what can we actually conclude about zero from this sweep?",
+      "files": [
+        "skills/witness-plural-branches/examples/russian-decimals.json"
+      ],
+      "expected_output": "1.5 reaches other. Zero has no witness among 0–25 and the two explicit decimals; the result is scoped to that sample set and runtime."
+    }
+  ]
+}

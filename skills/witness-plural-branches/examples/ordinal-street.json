@@ -1,0 +1,15 @@
+{
+  "locale": "en",
+  "type": "ordinal",
+  "selectors": [
+    "=1",
+    "one",
+    "two",
+    "few",
+    "other"
+  ],
+  "domain": {
+    "min": 0,
+    "max": 24
+  }
+}

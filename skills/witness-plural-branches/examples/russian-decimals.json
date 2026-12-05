@@ -1,0 +1,19 @@
+{
+  "locale": "ru",
+  "type": "cardinal",
+  "selectors": [
+    "one",
+    "few",
+    "many",
+    "other",
+    "zero"
+  ],
+  "domain": {
+    "min": 0,
+    "max": 25,
+    "decimals": [
+      1.5,
+      2.2
+    ]
+  }
+}

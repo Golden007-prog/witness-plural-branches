@@ -1,0 +1,15 @@
+{
+  "locale": "en",
+  "type": "cardinal",
+  "offset": 1,
+  "selectors": [
+    "=0",
+    "=1",
+    "one",
+    "other"
+  ],
+  "domain": {
+    "min": 0,
+    "max": 5
+  }
+}
